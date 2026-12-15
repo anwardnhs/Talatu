@@ -32,7 +32,7 @@ export const companyPages = {
     focus: "Talatu Interactive publishes games for console, PC and mobile platforms, working with independent developers to bring their titles to market. ",
   },
   licensing: {
-    image: "/images/Gemini_Generated_Image_8wjdjd8wjdjd8wjd.jpeg", alt: "Harmattan Court series artwork",
+    image: "/images/optimized/hero-fifth-bench.webp", alt: "The Fifth Bench fictional courtroom drama poster",
     heading: "Stories beyond the screen.",
   },
 };

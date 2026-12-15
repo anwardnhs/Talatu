@@ -1,4 +1,3 @@
-﻿import { CompanyFigures } from "@/components/home/CompanyFigures";
 import { HomeStorySlideshow } from "@/components/home/HomeStorySlideshow";
 
 export function HomeIntro() {
@@ -9,7 +8,6 @@ export function HomeIntro() {
       aria-labelledby="intro-heading"
     >
       <HomeStorySlideshow />
-      <CompanyFigures />
     </section>
   );
 }

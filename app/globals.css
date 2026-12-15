@@ -515,14 +515,14 @@ body { font-size: var(--text-body); line-height: 1.65; }
 .intro-production-image img { object-fit:cover; }
 .intro-production-image::after { content:''; position:absolute; inset:55% 0 0; background:linear-gradient(transparent,#000b); pointer-events:none; }
 .intro-production-image figcaption { position:absolute; bottom:24px; left:24px; right:24px; color:#faf8f4; font-size:14px; z-index:1; }
-.world-card-poster .world-card-media { background:#211d18; aspect-ratio:2 / 3; }
+.world-card-poster .world-card-media { background:#211d18; aspect-ratio:4 / 3; }
 .world-card-poster .world-card-tag { display:none; }
 .world-card-poster .world-card-media::after { display:none; }
 .world-card-media:has(.world-image) .world-card-arrow { color:#fff; background:#17161470; border-color:#ffffff60; }
 .world-card-media:has(.world-image) .world-card-tag { color:#fff; background:#171614a6; }
 .world-card-link:hover .world-card-media:has(.world-image) .world-card-arrow { color:#171614; background:#faf8f4; }
 @media(max-width:700px) { .intro-production-image { min-height:360px; } }
-@media(max-width:640px) { .worlds-grid .world-card-poster .world-card-media { aspect-ratio:2 / 3; } }
+@media(max-width:640px) { .worlds-grid .world-card-poster .world-card-media { aspect-ratio:4 / 3; } }
 /* Official Talatu symbol; wordmarks remain typographic. */
 .hero-art-stamp { width:96px; height:96px; left:-40px; background:transparent; border:0; }
 .hero-art-stamp img { display:block; width:100%; height:100%; object-fit:contain; }
@@ -771,6 +771,15 @@ input[aria-invalid=true],textarea[aria-invalid=true] { border-color:#9a4048; box
  .home-story-controls button:not(.home-story-pause) { justify-content:center; font-size:14px; padding:10px 8px; }
 }
 @media(prefers-reduced-motion:reduce) { .home-story-controls button { transition:none !important; } .story-universe-link:hover .city-hero-cta-icon svg { transform:none; } }
+
+/* Centre the homepage message over its full-bleed city image. */
+.city-hero-content { align-items:center; text-align:center; }
+.city-hero h1 { width:100%; text-align:center; }
+.city-hero-description { margin-inline:auto; text-align:center; }
+.city-hero-actions { justify-content:center; }
+@media(max-width:700px) {
+  .city-hero-actions { align-items:center; }
+}
 /* Unboxed company icons and direct company names in the menu. */
 #dropdown-Businesses .division-icon { width:28px; height:28px; background:transparent; border:0; border-radius:0; }
 #dropdown-Businesses .mega-links > a { gap:16px; }
