@@ -1,4 +1,4 @@
-import { Inter } from "next/font/google";
+import { Inter, Poppins } from "next/font/google";
 import "./globals.css";
 import { WebsiteStructuredData } from "@/components/seo/WebsiteStructuredData";
 import { siteUrl } from "@/lib/seo/metadata";
@@ -6,6 +6,7 @@ import { site } from "@/data/site";
 import { SiteChrome } from "@/components/layout/SiteChrome";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
+const poppins = Poppins({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-poppins" });
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
@@ -22,7 +23,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={inter.variable}>
+    <html lang="en" className={`${inter.variable} ${poppins.variable}`}>
       <body id="page-top" className="font-sans">
         <WebsiteStructuredData />
         <SiteChrome>{children}</SiteChrome>
