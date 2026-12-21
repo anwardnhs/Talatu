@@ -8,7 +8,7 @@ import "./overview.css";
 export const metadata = createPageMetadata({
   title: "About Talatu",
   description:
-    "Talatu Plc is a Nigerian media and entertainment group founded in Kaduna in 1962, with six companies operating across eight African markets.",
+    "Talatu Plc is a Nigerian media and entertainment group founded in Kaduna in 1962, home to diverse media companies telling African stories in print, on screen and online.  ",
   path: "/about",
 });
 
@@ -29,12 +29,12 @@ export default function AboutPage() {
         <div className="overview-hero-copy">
           <h1>Multi-platform media company</h1>
           <p>
-            Talatu Plc is home to television channels, news titles, film studios
-            and digital platforms. Our companies tell African stories in print,
-            on screen and online.
+            Talatu is a Nigerian media and entertainment group founded in Kaduna
+            in 1962, home to diverse media companies telling African stories in
+            print, on screen and online.
           </p>
           <Link className="overview-primary-link" href="/businesses">
-            Explore our companies
+            Explore Talatu
             <FiArrowUpRight aria-hidden="true" />
           </Link>
         </div>
@@ -119,7 +119,7 @@ export default function AboutPage() {
               <p>Ikoyi, Lagos</p>
             </article>
             <article>
-              <span>Operational headquarters</span>
+              <span>Creative Campus</span>
               <h3>Southstone Campus</h3>
               <p>Lekki–Epe Expressway, Lagos</p>
             </article>
