@@ -3,8 +3,7 @@
 import Image from "@/components/media/OptimizedImage";
 import { useEffect, useState } from "react";
 import { Film, Tv, Newspaper, Gamepad2 } from "lucide-react";
-import { FiArrowUpRight } from "react-icons/fi";
-import { Button } from "@/components/ui/button";
+import { HomeBrandFilm } from "@/components/home/HomeBrandFilm";
 import { heroArtwork } from "@/data/hero";
 
 const media = [
@@ -66,14 +65,7 @@ export function HomeHero() {
           </div>
         </div>
         <div className="city-hero-actions">
-          <Button asChild size="lg">
-            <a href="#businesses">
-              Explore our Universe
-              <span className="city-hero-cta-icon">
-                <FiArrowUpRight size={20} aria-hidden="true" />
-              </span>
-            </a>
-          </Button>
+          <HomeBrandFilm />
         </div>
       </div>
     </section>

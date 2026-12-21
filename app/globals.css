@@ -844,3 +844,20 @@ input[aria-invalid=true],textarea[aria-invalid=true] { border-color:#9a4048; box
   .city-hero-image { object-position:50% 48% !important; }
   .city-hero-shade { background:linear-gradient(90deg,rgba(8,10,11,.42),rgba(8,10,11,.18)),linear-gradient(180deg,rgba(8,10,11,.45),transparent 25%,rgba(8,10,11,.62)); }
 }
+
+.hero-film-trigger {
+  min-height:56px; padding:8px 8px 8px 24px; gap:20px; border-radius:99px;
+  background:#f3ece0; color:#172b3d; border:1px solid #f8f1e180;
+  box-shadow:0 3px 18px #07151e14;
+  font:500 16px/1.4 var(--font-poppins),Arial,sans-serif;
+}
+.hero-film-trigger:hover { background:#fff; }
+.hero-film-trigger:hover .city-hero-cta-icon svg { transform:translate(2px,-2px); }
+.brand-film-dialog {
+  width:min(94vw,1200px); max-width:none; max-height:94svh; overflow:auto;
+  padding:20px; gap:16px; background:#171614; color:#f5f3ef; border:1px solid #ffffff26;
+}
+.brand-film-dialog [data-dialog-close] { color:#fff; }
+.brand-film-dialog video { display:block; width:100%; max-height:76svh; background:#000; }
+@media(max-width:560px) { .brand-film-dialog { width:94vw; padding:16px; } }
+@media(prefers-reduced-motion:reduce) { .hero-film-trigger:hover .city-hero-cta-icon svg { transform:none; } }
